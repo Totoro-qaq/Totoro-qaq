@@ -9,6 +9,7 @@ The detection-frame, document, parameter-adjustment, preference-comparison, and 
 | Project | Source | Repository license |
 | --- | --- | --- |
 | vLLM | [Official artwork](https://raw.githubusercontent.com/vllm-project/vllm/main/docs/assets/logos/vllm-logo-only-light.png) | [Apache-2.0](./licenses/vllm-LICENSE.txt) |
+| vLLM Metal | [Official favicon](https://github.com/vllm-project/vllm-metal/blob/a05354ca1ae78f4d5db8d5132d3db88ad79c0d9c/docs/assets/vllm-metal-favicon.svg), scaled and paired with the project name on a gray background in `vllm-metal.svg` | [Apache-2.0](./licenses/vllm-LICENSE.txt) |
 | SGLang | [Official artwork](https://raw.githubusercontent.com/sgl-project/sglang/main/assets/logo_square.png) | [Apache-2.0](./licenses/sglang-LICENSE.txt) |
 | llama.cpp | [Official artwork](https://raw.githubusercontent.com/ggml-org/llama.cpp/master/media/llama1-icon-transparent.svg) | [MIT](./licenses/llama-cpp-LICENSE.txt) |
 | ONNX Runtime | [Official artwork](https://raw.githubusercontent.com/microsoft/onnxruntime/main/docs/images/ONNX_Runtime_icon.png) | [MIT](./licenses/onnxruntime-LICENSE.txt) |

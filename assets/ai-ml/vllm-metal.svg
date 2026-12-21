@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="32" viewBox="0 0 113 32" role="img" aria-labelledby="title desc">
+  <title id="title">vLLM Metal pull requests</title>
+  <desc id="desc">vLLM Metal project icon and name. See NOTICE.md for attribution.</desc>
+  <rect width="113" height="32" rx="3" fill="#30363d"/>
+  <svg x="8" y="6" width="20" height="20" viewBox="0 0 64 64" aria-hidden="true">
+    <rect width="64" height="64" rx="14" fill="#101722"/>
+    <g transform="translate(6 12.69333) scale(0.22307)">
+      <path fill="#e4eaf2" d="M0 161.887L33.714 34.681 92.654 38.681 60 161.887Z"/>
+      <path fill="#98abc3" d="M138.68 32L190.199 0 233.103 161.887H173.103Z"/>
+      <path fill="#fdb515" d="M33.714 34.681H97.317V161.887Z"/>
+      <path fill="#30a2ff" d="M97.317 161.887H147.295L190.199 0 131.376 30.962Z"/>
+    </g>
+  </svg>
+  <text x="36" y="21" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ffffff">vLLM Metal</text>
+</svg>
