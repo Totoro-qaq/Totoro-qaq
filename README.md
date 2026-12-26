@@ -1,7 +1,5 @@
 # Hi, I'm Totoro.
 
-**DeerFlow committer.**
-
 Working on agent runtimes and LLM inference systems.
 
 ### Selected open-source work
